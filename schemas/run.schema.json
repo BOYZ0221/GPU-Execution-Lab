@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GPU Execution Lab run metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "experiment_id",
+    "experiment_version",
+    "schema_version",
+    "git_commit",
+    "module",
+    "evidence_kind",
+    "gpu_model",
+    "gpu_device_id",
+    "driver_version",
+    "os_version",
+    "compiler_version",
+    "configuration",
+    "input_size",
+    "input_unit",
+    "seed",
+    "timing_unit",
+    "validation_result",
+    "sample_count",
+    "limitations",
+    "status_reason"
+  ],
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "experiment_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "git_commit": {
+      "type": "string",
+      "pattern": "^(?:[0-9a-f]{40}|[0-9a-f]{64})$"
+    },
+    "module": {
+      "enum": [
+        "etw",
+        "pipeline",
+        "memory"
+      ]
+    },
+    "evidence_kind": {
+      "enum": [
+        "measured",
+        "synthetic_test",
+        "historical_reference"
+      ]
+    },
+    "gpu_model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "gpu_device_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "driver_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "os_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "compiler_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "input_unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "configuration": {
+      "type": "object"
+    },
+    "input_size": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sample_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "timing_unit": {
+      "enum": [
+        "ns",
+        "us",
+        "ms",
+        "ticks"
+      ]
+    },
+    "validation_result": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "SKIP"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status_reason": {
+      "type": "string"
+    }
+  }
+}

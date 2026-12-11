@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these experiments, cite the software version and the specific research report."
+title: GPU-Execution-Lab
+type: software
+version: "0.1.0"
+authors:
+  - name: BOYZ0221
+abstract: "Bounded Windows GPU experiments for Present measurement, pipeline initialization, and memory upload."
+keywords:
+  - D3D12
+  - ETW
+  - GPU benchmarking
+  - reproducibility
+license: Apache-2.0
+repository-code: "https://github.com/BOYZ0221/GPU-Execution-Lab"

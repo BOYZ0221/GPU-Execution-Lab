@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 413" role="img">
+<title>Sparse-update timing changes with size</title><desc>Path − Upload-direct. Dot: median  |  line: Q1–Q3</desc>
+<rect width="850" height="413" fill="#fff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#173047">
+<text x="20" y="28" font-size="20">Sparse-update timing changes with size</text>
+<text x="20" y="51" font-size="13">Path − Upload-direct. Dot: median  |  line: Q1–Q3</text>
+<path d="M 299.3 68 V 357" stroke="#dde6ec"/>
+<text x="287.2857142857143" y="377" font-size="12">-200</text>
+<path d="M 377.9 68 V 357" stroke="#dde6ec"/>
+<text x="365.8571428571429" y="377" font-size="12">-160</text>
+<path d="M 456.4 68 V 357" stroke="#dde6ec"/>
+<text x="444.42857142857144" y="377" font-size="12">-120</text>
+<path d="M 535.0 68 V 357" stroke="#dde6ec"/>
+<text x="523.0" y="377" font-size="12">-80</text>
+<path d="M 613.6 68 V 357" stroke="#dde6ec"/>
+<text x="601.5714285714286" y="377" font-size="12">-40</text>
+<path d="M 692.1 68 V 357" stroke="#52687a"/>
+<text x="680.1428571428571" y="377" font-size="12">0</text>
+<path d="M 770.7 68 V 357" stroke="#dde6ec"/>
+<text x="758.7142857142858" y="377" font-size="12">40</text>
+<text x="20" y="88" font-size="13">A  4 KiB  upload-default</text>
+<path d="M737.2 84 H777.0" stroke="#176981" stroke-width="4"/>
+<circle cx="759.9" cy="84" r="5" fill="#176981" stroke="white"/>
+<text x="20" y="124" font-size="13">A  1024 KiB  upload-default</text>
+<path d="M386.6 120 H554.3" stroke="#ad582a" stroke-width="4"/>
+<circle cx="494.0" cy="120" r="5" fill="#ad582a" stroke="white"/>
+<text x="20" y="160" font-size="13">A  4 KiB  gpu-upload</text>
+<path d="M675.3 156 H705.5" stroke="#176981" stroke-width="4"/>
+<circle cx="698.9" cy="156" r="5" fill="#176981" stroke="white"/>
+<text x="20" y="196" font-size="13">A  1024 KiB  gpu-upload</text>
+<path d="M306.6 192 H409.7" stroke="#ad582a" stroke-width="4"/>
+<circle cx="333.2" cy="192" r="5" fill="#ad582a" stroke="white"/>
+<text x="20" y="232" font-size="13">B  4 KiB  upload-default</text>
+<path d="M758.6 228 H778.3" stroke="#176981" stroke-width="4"/>
+<circle cx="762.7" cy="228" r="5" fill="#176981" stroke="white"/>
+<text x="20" y="268" font-size="13">B  1024 KiB  upload-default</text>
+<path d="M401.1 264 H713.1" stroke="#ad582a" stroke-width="4"/>
+<circle cx="503.6" cy="264" r="5" fill="#ad582a" stroke="white"/>
+<text x="20" y="304" font-size="13">B  4 KiB  gpu-upload</text>
+<path d="M671.5 300 H731.0" stroke="#176981" stroke-width="4"/>
+<circle cx="696.9" cy="300" r="5" fill="#176981" stroke="white"/>
+<text x="20" y="340" font-size="13">B  1024 KiB  gpu-upload</text>
+<path d="M320.3 336 H399.3" stroke="#ad582a" stroke-width="4"/>
+<circle cx="387.3" cy="336" r="5" fill="#ad582a" stroke="white"/>
+<text x="20" y="377" font-size="13">End-to-end difference (µs)</text>
+<text x="20" y="400" font-size="11">Source: datasets/memory.csv. Six processes per logical adapter and condition. End-to-end includes readback.</text>
+</g></svg>

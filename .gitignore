@@ -1,0 +1,5 @@
+/build/
+/runs/
+/CMakeUserPresets.json
+__pycache__/
+*.etl

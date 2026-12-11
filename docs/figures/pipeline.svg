@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 269" role="img">
+<title>Pipeline cost shifts into preparation</title><desc>Paired eager − lazy. Dot: median  |  line: Q1–Q3</desc>
+<rect width="850" height="269" fill="#fff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#173047">
+<text x="20" y="28" font-size="20">Pipeline cost shifts into preparation</text>
+<text x="20" y="51" font-size="13">Paired eager − lazy. Dot: median  |  line: Q1–Q3</text>
+<path d="M 278.3 68 V 213" stroke="#dde6ec"/>
+<text x="266.3333333333333" y="233" font-size="12">-2500</text>
+<path d="M 370.0 68 V 213" stroke="#dde6ec"/>
+<text x="358.0" y="233" font-size="12">-2000</text>
+<path d="M 461.7 68 V 213" stroke="#dde6ec"/>
+<text x="449.66666666666663" y="233" font-size="12">-1500</text>
+<path d="M 553.3 68 V 213" stroke="#dde6ec"/>
+<text x="541.3333333333333" y="233" font-size="12">-1000</text>
+<path d="M 645.0 68 V 213" stroke="#dde6ec"/>
+<text x="633.0" y="233" font-size="12">-500</text>
+<path d="M 736.7 68 V 213" stroke="#52687a"/>
+<text x="724.6666666666667" y="233" font-size="12">0</text>
+<text x="20" y="88" font-size="13">A  first request</text>
+<path d="M306.7 84 H364.1" stroke="#176981" stroke-width="4"/>
+<circle cx="347.4" cy="84" r="5" fill="#176981" stroke="white"/>
+<text x="20" y="124" font-size="13">A  preparation + first request</text>
+<path d="M665.2 120 H770.9" stroke="#ad582a" stroke-width="4"/>
+<circle cx="737.1" cy="120" r="5" fill="#ad582a" stroke="white"/>
+<text x="20" y="160" font-size="13">B  first request</text>
+<path d="M324.0 156 H342.6" stroke="#176981" stroke-width="4"/>
+<circle cx="332.7" cy="156" r="5" fill="#176981" stroke="white"/>
+<text x="20" y="196" font-size="13">B  preparation + first request</text>
+<path d="M709.8 192 H764.6" stroke="#ad582a" stroke-width="4"/>
+<circle cx="731.0" cy="192" r="5" fill="#ad582a" stroke="white"/>
+<text x="20" y="233" font-size="13">CPU difference (µs)</text>
+<text x="20" y="256" font-size="11">Source: datasets/pipeline.csv. Eight process pairs per logical adapter; three samples per arm.</text>
+</g></svg>

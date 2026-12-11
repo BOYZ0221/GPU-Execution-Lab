@@ -1,0 +1,19 @@
+# SPDX-FileCopyrightText: 2026 BOYZ0221
+# SPDX-License-Identifier: Apache-2.0
+
+name: Windows build and CPU checks
+on:
+  push:
+  pull_request:
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cmake -S . -B build -A x64
+      - run: cmake --build build --config Release
+      - name: Run CPU checks
+        run: ctest --test-dir build -C Release --output-on-failure -E "^cli_info$"
